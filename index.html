@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090612">
+  <title>For Hoor ❤️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stars"></div>
+
+  <!-- Password screen -->
+  <section id="lockScreen" class="screen active">
+    <div class="lock-card">
+      <div class="heart">♥</div>
+      <p class="eyebrow">A little surprise for</p>
+      <h1>Hoor</h1>
+      <p class="sub">There is something waiting for you...</p>
+      <form id="passwordForm">
+        <input id="passwordInput" type="password" autocomplete="off" placeholder="Enter password" aria-label="Password">
+        <button type="submit">Open my heart ♡</button>
+      </form>
+      <p id="wrongPassword" class="error">Not quite... try again ❤️</p>
+    </div>
+  </section>
+
+  <!-- Main experience -->
+  <main id="mainSite" class="hidden">
+    <section class="hero">
+      <div class="floating-hearts"></div>
+      <p class="tiny">A birthday surprise made especially for</p>
+      <h2>Hoor</h2>
+      <div class="birthday">HAPPY<br><span>BIRTHDAY</span></div>
+      <div class="cake">🎂</div>
+      <p class="date">01 • 09 • 2003</p>
+      <button id="startBtn" class="primary">Start the surprise ✨</button>
+    </section>
+
+    <section class="letter reveal">
+      <p class="section-label">A letter from Ahmed</p>
+      <h3>To my favorite person, Hoor ❤️</h3>
+      <p>
+        كل سنة وانتي طيبة يا حور، وكل سنة وانتي أجمل حاجة في حياتي.
+        يمكن الكلام مهما كان حلو مش هيقدر يوصف مكانتك عندي، بس أنا حابب في يومك
+        أقولك إن وجودك في حياتي فرق معايا أكتر مما تتخيلي.
+      </p>
+      <p>
+        أتمنى السنة الجديدة من عمرك تكون مليانة فرحة وراحة ونجاحات،
+        وأتمنى أفضل أشوف ضحكتك قدامي دايمًا. ولو الأيام اتغيرت،
+        أتمنى تفضلي دايمًا الشخص اللي قلبي اختاره.
+      </p>
+      <p class="signature">— Ahmed, with all my heart ♥</p>
+    </section>
+
+    <section class="gallery reveal">
+      <p class="section-label">Little moments of you</p>
+      <h3>Beautiful, just as you are.</h3>
+      <div class="photo-grid">
+        <figure><img src="images/hoor-1.jpg" alt="Hoor"></figure>
+        <figure><img src="images/hoor-2.jpg" alt="Hoor"></figure>
+        <figure class="wide"><img src="images/hoor-3.jpg" alt="Hoor"></figure>
+        <figure><img src="images/hoor-4.jpg" alt="Hoor"></figure>
+        <figure><img src="images/hoor-5.jpg" alt="Hoor"></figure>
+        <figure class="wide"><img src="images/hoor-6.jpg" alt="Hoor"></figure>
+      </div>
+    </section>
+
+    <section class="music reveal">
+      <div class="vinyl">♫</div>
+      <p class="section-label">Our song</p>
+      <h3>My Heart Will Go On</h3>
+      <p class="muted">Céline Dion · Titanic</p>
+      <button id="musicBtn" class="music-btn">▶ Play the song</button>
+    </section>
+
+    <section class="final reveal">
+      <div class="final-heart">♥</div>
+      <h3>One more thing...</h3>
+      <p>
+        مهما كتبت، لسه في كلام كتير جوايا مش عارف أقوله.
+        بس لو في حاجة واحدة أتمنى تعرفيها النهارده:
+      </p>
+      <strong>You are very, very special to me, Hoor.</strong>
+      <p class="end">Happy Birthday, my beautiful Hoor. ❤️</p>
+    </section>
+
+    <footer>Made with love by Ahmed · 2026</footer>
+  </main>
+
+  <!-- Music overlay -->
+  <div id="musicModal" class="modal hidden">
+    <div class="modal-box">
+      <button id="closeMusic" class="close">×</button>
+      <h3>My Heart Will Go On 🎵</h3>
+      <div class="video-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/pZk_YV7yqeA?rel=0"
+          title="Celine Dion - My Heart Will Go On"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+      <p class="muted">Tap play inside the video to start the song.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
